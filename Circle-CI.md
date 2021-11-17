@@ -11,3 +11,7 @@ allows to setup different tools/cli's
 ## using environment variables
 ### setting up in Circle CI
 - used for API keys, passwords, etc.
+![Environment Variables](https://user-images.githubusercontent.com/14042720/142245781-536a178f-50a5-4603-9bd6-cb3d6693f9e9.PNG)
+
+### using environment variables into cloud server
+
