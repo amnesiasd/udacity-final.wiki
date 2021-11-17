@@ -18,5 +18,6 @@ allows to setup different tools/cli's
 
 ### viewing deployment status
 - Able to only deploy on specific branches
+![Branch flow](https://user-images.githubusercontent.com/14042720/142246533-5fdcde97-620f-42ab-b14a-0221df810795.PNG)
 
 
