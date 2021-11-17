@@ -14,4 +14,9 @@ allows to setup different tools/cli's
 ![Environment Variables](https://user-images.githubusercontent.com/14042720/142245781-536a178f-50a5-4603-9bd6-cb3d6693f9e9.PNG)
 
 ### using environment variables into cloud server
+![using env variables](https://user-images.githubusercontent.com/14042720/142246144-edd785fa-625e-4667-96f4-1bcf539a5b76.PNG)
+
+### viewing deployment status
+- Able to only deploy on specific branches
+
 
